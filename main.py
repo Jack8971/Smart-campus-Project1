@@ -14,7 +14,9 @@ def main():
     print("Smart Campus Event Scheduler")
     print("-" * 40)
 
-    loader = DataLoader("data/campus_data.json")
+    # Both Data files below
+    loader = DataLoader("data/campus_data_invalid.json")
+    # loader = DataLoader("data/campus_data.json")
     rooms, events = loader.load()
 
     print(f"\nLoaded {len(rooms)} rooms and {len(events)} events, validated in parallel.")

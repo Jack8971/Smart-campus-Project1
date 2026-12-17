@@ -1,0 +1,11 @@
+{
+    "rooms": [
+      {"id": "R101", "capacity": 40, "equipment": ["projector", "whiteboard"]},
+      {"id": "R999", "capacity": -5, "equipment": ["whiteboard"]}
+    ],
+    "events": [
+      {"name": "Valid Event", "attendees": 20, "requiredEquipment": ["projector"], "startTime": "09:00", "endTime": "10:00"},
+      {"name": "Bad Attendees", "attendees": -3, "requiredEquipment": ["projector"], "startTime": "10:00", "endTime": "11:00"},
+      {"name": "Impossible Event", "attendees": 500, "requiredEquipment": ["projector"], "startTime": "12:00", "endTime": "13:00"}
+    ]
+  }
