@@ -4,7 +4,7 @@
     {"id": "R202", "capacity": 25, "equipment": ["whiteboard"]}
     ],
     "events": [
-    {"name": "Coding Club", "attendees": 30, "requiredEquipment": ["projector"]},
-    {"name": "Math Society", "attendees": 20, "requiredEquipment": ["whiteboard"]}
+    {"name": "Coding Club", "attendees": 30, "requiredEquipment": ["projector"], "startTime": "09:00", "endTime": "10:30"},
+    {"name": "Math Society", "attendees": 20, "requiredEquipment": ["whiteboard"], "startTime": "09:30", "endTime": "11:00"}
     ]
 }

@@ -23,3 +23,8 @@ class InvalidRoomError(SchedulerError):
 class NoSuitableRoomError(SchedulerError):
     """Raised when no room can host a given event."""
     pass
+
+
+class TimeConflictError(SchedulerError):
+    """Raised when a booking overlaps another or has an invalid time range."""
+    pass
