@@ -14,27 +14,32 @@ room without double-booking.
 
 ## Status
 
-This is the project skeleton (Commit 1). 
+This is the projects 2 second commit
 
 ## How to Run
 
 ```
+Python main.py
 ```
 
 ## Programming Language
 
-Python 3 — justification and full documentation
+Python — justification and full documentation
 
 ## Project Structure
 
 ```
 campus-event-scheduler/
+├── .gitignore
 ├── README.md
 ├── main.py
 ├── data/
 │   └── campus_data.json
 ├── src/
-│   └── (added later)
+│   ├── __init__.py
+│   ├── exceptions.py
+│   ├── room.py
+│   └── event.py
 └── tests/
-    └── (added later)
+    └── .gitkeep
 ```

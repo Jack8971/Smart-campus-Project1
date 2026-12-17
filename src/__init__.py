@@ -1,0 +1,1 @@
+"""Smart Campus Event Scheduler package."""
