@@ -1,0 +1,13 @@
+# AI was used to create this .gitignore file.
+# Python FILES
+__pycache__/        # Folder Python makes to cache compiled modules
+*.pyc               # Compiled Python bytecode files
+*.pyo               # Optimized compiled bytecode (older Python)
+
+# Virtual environments
+.venv/              # Common name for a Python virtual environment
+venv/               # Alternate common name
+
+# IDE / editor settings
+.vscode/            # VS Code workspace settings
+.idea/              # PyCharm / IntelliJ settings
