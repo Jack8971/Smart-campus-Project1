@@ -1,9 +1,10 @@
 """Smart Campus Event Scheduler - entry point.
 
-Loads rooms and events from JSON via the DataLoader and prints them.
+Loads data from JSON, runs the scheduler, and prints the assignments.
 """
 
 from src.data_loader import DataLoader
+from src.scheduler import Scheduler
 
 
 def main():
@@ -13,18 +14,13 @@ def main():
     loader = DataLoader("data/campus_data.json")
     rooms, events = loader.load()
 
-    print(f"\nLoaded {len(rooms)} rooms:")
-    for room in rooms:
-        print(f"  {room}")
-
-    print(f"\nLoaded {len(events)} events:")
-    for event in events:
-        print(f"  {event}")
-
+    print(f"\nLoaded {len(rooms)} rooms and {len(events)} events.")
     if loader.errors:
-        print(f"\nTotal invalid records skipped: {len(loader.errors)}")
-    else:
-        print("\nAll records loaded successfully.")
+        print(f"Skipped {len(loader.errors)} invalid records during load.")
+
+    scheduler = Scheduler(rooms, events)
+    scheduler.run()
+    scheduler.print_schedule()
 
 
 if __name__ == "__main__":

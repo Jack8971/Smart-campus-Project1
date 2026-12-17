@@ -14,7 +14,7 @@ room without double-booking.
 
 ## Status
 
-This is the projects 3rd commit
+This is the projects 4th commit
 
 ## How to Run
 
@@ -41,6 +41,7 @@ campus-event-scheduler/
 │   ├── exceptions.py
 │   ├── room.py
 │   └── event.py
+│   └── scheduler.py
 └── tests/
     └── .gitkeep
 ```
